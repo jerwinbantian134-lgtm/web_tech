@@ -31,5 +31,86 @@
              placeholder="name@example.com"
              required maxlength="80">
     </p>
+
+     <!-- Password -->
+    <p>
+      <label for="password">Password:</label><br>
+      <input type="password" id="password" name="password"
+             placeholder="At least 8 characters"
+             required minlength="8" maxlength="20">
+    </p>
+
+    <!-- Birthday -->
+    <p>
+      <label for="birthday">Birthday:</label><br>
+      <input type="date" id="birthday" name="birthday" required>
+    </p>
+
+    <!-- Gender (radio buttons) -->
+    <p>
+      Gender:<br>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+    </p>
+
+    <!-- Program (drop-down list) -->
+    <p>
+      <label for="program">Program:</label><br>
+      <select id="program" name="program" required>
+        <option value="">-- Select a program --</option>
+        <option value="bsit">BS Information Technology</option>
+        <option value="bscs">BS Computer Science</option>
+        <option value="bsis">BS Information Systems</option>
+        <option value="bsed">BS Education</option>
+        <option value="bsba">BS Business Administration</option>
+      </select>
+    </p>
+
+    <!-- Hobbies (checkboxes) -->
+    <p>
+      Hobbies:<br>
+      <input type="checkbox" id="reading" name="hobbies" value="reading">
+      <label for="reading">Reading</label>
+
+      <input type="checkbox" id="gaming" name="hobbies" value="gaming">
+      <label for="gaming">Gaming</label>
+
+      <input type="checkbox" id="sports" name="hobbies" value="sports">
+      <label for="sports">Sports</label>
+
+      <input type="checkbox" id="music" name="hobbies" value="music">
+      <label for="music">Music</label>
+    </p>
+
+    <!-- Address (textarea) -->
+    <p>
+      <label for="address">Address:</label><br>
+      <textarea id="address" name="address" rows="3" cols="40"
+                placeholder="House no., Street, Barangay, City"
+                required minlength="10" maxlength="150"></textarea>
+    </p>
+
+    <!-- Comments (textarea) -->
+    <p>
+      <label for="comments">Comments:</label><br>
+      <textarea id="comments" name="comments" rows="4" cols="40"
+                placeholder="Write any comments here (optional)"
+                maxlength="250"></textarea>
+    </p>
+
+    <!-- Submit and Reset buttons -->
+    <p>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+    </p>
+
+  </form>
+
 </body>
 </html>
