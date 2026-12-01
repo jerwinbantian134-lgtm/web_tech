@@ -6,6 +6,176 @@
     <title>schedule</title>
 </head>
 <body>
-    
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Enrolment Load</title>
+  <style>
+    body {
+      font-family: Roboto, Arial, Helvetica, sans-serif;
+      font-size: 12px;
+      color: #000;
+      background: #fff;
+      margin: 0;
+      padding: 8px 8px 40px;
+    }
+    .title { text-align: center; }
+    .title h1 { font-size: 15px; margin: 0; text-transform: uppercase; }
+    .title p  { font-size: 11px; margin: 2px 0 0; }
+
+    .printed { text-align: right; margin: 12px 0 10px; }
+
+    /* Student information (two columns) */
+    .info { width: 100%; border-collapse: collapse; margin-bottom: 14px; }
+    .info td { width: 50%; vertical-align: top; padding: 5px 0; }
+    .info .big   { font-size: 16px; font-weight: bold; }
+    .info .line  { display: inline-block; width: 215px; border-bottom: 1px solid #000; }
+
+    .units { margin: 0 0 6px 10px; }
+    .units span { margin-right: 60px; }
+
+    /* Subjects table */
+    table.subjects { width: 100%; border-collapse: collapse; }
+    table.subjects th,
+    table.subjects td { border: 1px solid #000; padding: 2px 3px; text-align: left; }
+    table.subjects th { text-transform: uppercase; font-size: 11px; }
+    table.subjects th.center { text-align: center; }
+
+    /* Fees */
+    .fees-wrap { display: flex; justify-content: space-between; margin-top: 28px; }
+    table.fees { border-collapse: collapse; margin-left: 12px; }
+    table.fees td { padding: 5px 4px; }
+    table.fees td.amount { text-align: right; font-weight: bold; width: 130px; }
+    table.fees td.total  { text-align: right; padding-right: 60px; }
+    .downpayment { font-size: 15px; text-decoration: underline; margin: 12px 100px 0 0; }
+
+    .advised { margin-top: 30px; }
+    .advised span { display: inline-block; width: 170px; }
+    .advised b { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="title">
+    <h1>Student Enrolment Load</h1>
+    <p>1st Sem, AY 2026-2027</p>
+  </div>
+
+  <p class="printed">Date and time printed : <b>2026-8-25 11:31:45</b></p>
+
+  <!-- Student information -->
+  <table class="info">
+    <tr>
+      <td>Student ID : <span class="big">25-0574-693</span></td>
+      <td>Course / Major : <b>BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY / Web Technology Track</b></td>
+    </tr>
+    <tr>
+      <td>Student name : <span class="big">BANTIAN, JERWIN BUCANOG</span></td>
+      <td>Curriculum Year : <b>2025 - 2026</b></td>
+    </tr>
+    <tr>
+      <td>Student type : <b>Change Course</b></td>
+      <td>Year : <b>2</b></td>
+    </tr>
+    <tr>
+      <td>Student's Signature : <span class="line"></span></td>
+      <td>Parent's Signature : <span class="line"></span></td>
+    </tr>
+  </table>
+
+  <!-- Units summary -->
+  <p class="units">
+    <span>Maximum units the student can take : <b>20.0</b></span>
+    <span>Total student load taken: <b>17.0</b></span>
+  </p>
+
+  <!-- Subjects -->
+  <table class="subjects">
+    <thead>
+      <tr>
+        <th>Subject Code</th>
+        <th>Subject Title</th>
+        <th>Lec.<br>Units</th>
+        <th>Lab.<br>Units</th>
+        <th>Total<br>Units</th>
+        <th>Units<br>Taken</th>
+        <th class="center">Section</th>
+        <th>Room</th>
+        <th>Schedule</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>CC5</td>
+        <td>INFORMATION MANAGEMENT</td>
+        <td>2.0</td><td>1.0</td><td>3.0</td><td>3.0</td>
+        <td>CITCS 2E Group B</td>
+        <td>FLD<br>M306(lab)</td>
+        <td>MW 12:50PM-2:10PM<br>MWF 11:30AM-12:50PM(lab)</td>
+      </tr>
+      <tr>
+        <td>PATHFit 4</td>
+        <td>OUTDOOR AND ADVENTURE ACTIVITIES</td>
+        <td>2.0</td><td>0.0</td><td>2.0</td><td>2.0</td>
+        <td>CITCS 2K Group B</td>
+        <td>Gym</td>
+        <td>MW 3:30PM-4:50PM</td>
+      </tr>
+      <tr>
+        <td>SCIENCE 100</td>
+        <td>SCIENCE, TECHNOLOGY AND SOCIETY</td>
+        <td>3.0</td><td>0.0</td><td>3.0</td><td>3.0</td>
+        <td>CITCS 2K Group B</td>
+        <td>S230</td>
+        <td>MWF 8:50AM-10:10AM</td>
+      </tr>
+      <tr>
+        <td>SOC SCI 101N</td>
+        <td>ETHICS</td>
+        <td>3.0</td><td>0.0</td><td>3.0</td><td>3.0</td>
+        <td>CITCS 2F Group B</td>
+        <td>FLD</td>
+        <td>TTHSAT 10:10AM-11:30AM</td>
+      </tr>
+      <tr>
+        <td>CIT14</td>
+        <td>WEB TECHNOLOGIES</td>
+        <td>2.0</td><td>1.0</td><td>3.0</td><td>3.0</td>
+        <td>CITCS 2G Group A</td>
+        <td>FLD<br>M307(lab)</td>
+        <td>TTH 7:30AM-8:50AM<br>TTHSAT 8:50AM-10:10AM(lab)</td>
+      </tr>
+      <tr>
+        <td>SOC SCI 103N</td>
+        <td>THE CONTEMPORARY WORLD</td>
+        <td>3.0</td><td>0.0</td><td>3.0</td><td>3.0</td>
+        <td>AR II-1C-F</td>
+        <td>S321</td>
+        <td>TTHSAT 11:30AM-12:50PM</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Fees -->
+  <div class="fees-wrap">
+    <table class="fees">
+      <tr><td>Tuition Fee</td>        <td class="amount">14,875.00</td></tr>
+      <tr><td>Computer Lab Fee.</td>  <td class="amount">7,812.00</td></tr>
+      <tr><td>MiscFee</td>            <td class="amount">7,103.00</td></tr>
+      <tr><td>Other Charges</td>      <td class="amount">1,166.00</td></tr>
+      <tr><td class="total">Total Payable</td> <td class="amount">30,956.00</td></tr>
+    </table>
+
+    <div class="downpayment">Required DownPayment : 9,000.00</div>
+  </div>
+
+  <!-- Footer -->
+  <p class="advised"><span>Advised and printed by :</span> <b>JERWIN BUCANOG BANTIAN</b></p>
+
+</body>
+</html>
 </body>
 </html>
